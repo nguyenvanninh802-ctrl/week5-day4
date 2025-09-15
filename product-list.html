@@ -1,0 +1,9 @@
+<h2>📦 Danh sách sản phẩm</h2>
+<ul>
+  <li ng-repeat="p in products" ng-class="{ 'active-product': isActiveProduct(p.id) }">
+    <a href="#!/products/{{p.id}}">
+      {{ $index + 1 }}. <strong>{{ p.name }}</strong>
+    </a>
+    - {{ p.price | currency:"$":0 }}
+  </li>
+</ul>

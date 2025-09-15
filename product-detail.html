@@ -1,0 +1,9 @@
+<h2>📄 Chi tiết sản phẩm</h2>
+<div ng-if="product">
+  <p><strong>Tên:</strong> {{ product.name }}</p>
+  <p><strong>Giá:</strong> {{ product.price | currency:"₫":0 }}</p>
+  <a href="#!/">⬅️ Quay lại danh sách</a>
+</div>
+<div ng-if="!product">
+  <p>❌ Không tìm thấy sản phẩm</p>
+</div>
